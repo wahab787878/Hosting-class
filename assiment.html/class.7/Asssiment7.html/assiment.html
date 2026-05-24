@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            empty-cells: hide;
+            border-collapse: collapse;
+
+        }
+
+        td {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <img style="display: block; margin-left: auto; margin-right: auto;" src="Screenshot 2026-05-11 065336.png" alt="">
+    <h1 style="text-align: center; font-size: 60px;">Saylani Online Academy</h1>
+    <table align="center" style="height: 80%; width: 80%;  border: 1px solid white; background-color: lightgray;">
+        <tr style="text-align: center; font-size: 20px;" align="center">
+            <td colspan="2">
+                <h1>Student Registration Form</h1>
+            </td>
+        </tr>
+        <form action="" method="post" style="margin-left: 30px; font-size: 30px;">
+
+            <td callpadi align="left"><label style="padding-left: 35px; font-size: 22px;" for="name">Name: </label></td>
+
+            <td style="padding-bottom: 15px;" align="left"><input style="padding: 2px; font-size: 15px;"
+                    placeholder="Enter your name" size="70" width="90" type="text" id="name" name="name" required></td>
+
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="Father Name">Father
+                        Name:</label>
+                </td>
+                <td style="padding-bottom: 15px;" align="left"><input style="padding: 1px; font-size: 15px;"
+                        placeholder="Enter your father's name" size="70" type="text" id="Father Name" name="Father Name"
+                        required></td>
+
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="password">Password:</label>
+                </td>
+                <td style="padding-bottom: 15px;" align="left"><input placeholder="Enter your password"
+                        style="padding: 1px; font-size: 15px;" size="70" type="password" id="password" name="password"
+                        minlength="8" required></td>
+
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="address">Address:</label></td>
+                <td style="padding-bottom: 15px;" align="left"><textarea style="padding: 1px; font-size: 15px;"
+                        placeholder="Enter your address" size="70" id="address" name="address" required></textarea></td>
+
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="gender"
+                        name="gender">Gender:</label></td>
+                <td style="padding-bottom: 15px;" align="left">
+                    <input type="radio" id="male" size="70" name="gender" value="male" required>
+
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="language">language:</label>
+                </td>
+                <td style="padding-bottom: 15px;" align="left"> <input placeholder="Select languages you know" size="70"
+                        type="checkbox" id="urdu" name="language" value="urdu">
+                    <label for="urdu">Urdu</label>
+                    <input type="checkbox" id="english" size="70" name="language" value="english">
+                    <label for="english">English</label>
+                    <input type="checkbox" id="arabic" name="language" size="70" value="arabic">
+                    <label for="arabic">Arabic</label>
+                    <input type="checkbox" id="Chinese" name="language" size="70" value="chinese">
+                    <label for="Chinese">Chinese</label>
+                </td>
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="DOB">DOB:</label></td>
+                <td style="padding-bottom: 15px;" style="padding: 1px; font-size: 15px;" align="left"><input
+                        placeholder="Enter your date of birth" size="70" type="date" id="DOB" name="DOB" required>
+                </td>
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px  ;" for="email">Email:</label></td>
+                <td align="left"><input style="padding: 1px; font-size: 15px;" placeholder="Enter your email" size="70"
+                        type="email" id="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="phone">Phone:</label></td>
+                <td align="left"><input style="padding: 1px; font-size: 15px;" placeholder="Phone number" size="70"
+                        type="tel" id="phone" name="phone" required>
+                </td>
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px  ;" for="city">City:</label></td>
+                <td  align="left"><select style="padding: 3px; font-size: 15px;"placeholder="Select your city" size="1" id="city"
+                        name="city" required>
+                        <option value="">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select Your City&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</option>
+                        <option value="karachi">Karachi</option>
+                        <option value="lahore">Lahore</option>
+                        <option value="islamabad">Islamabad</option>
+                    </select>
+            </tr>
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="hobbies">Hobbies:</label></td>
+                <td style="padding-bottom: 15px;" align="left">
+                    <select placeholder="Select your hobbies" size="5" id="hobbies" name="hobbies" required>
+                        <option value="">Select Hobbies</option>
+                        <option value="hockey">Hockey</option>
+                        <option value="reading">Reading</option>
+                        <option value="sports">Sports</option>
+                        <option value="music">Music</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td align="left"><label style="padding-left: 35px; font-size: 22px;" for="picture">Picture
+                        Upload:</label>
+                </td>
+                <td style="padding-bottom: 15px;" align="left"><input style="padding: 1px; font-size: 15px;" size="70"
+                        type="file" id="picture" name="picture" required> <button style="padding: 1px; font-size: 15px;"
+                        type="button"> &nbsp;&nbsp; Upload&nbsp;&nbsp;&nbsp;</td></td>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center"><input style="padding: 2px; font-size: 15px;" size="50" type="submit"
+                        value=" &nbsp;&nbsp;&nbsp;Submit Form&nbsp;&nbsp;&nbsp;"></td>
+            </tr>
+        </form>
+
+        </td>
+        </tr>
+    </table>
+</body>
+
+</html>

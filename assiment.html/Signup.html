@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Signup Here</h1>
+    <form action="/assiment.html/submit.html" method="get"><br>
+        <br><label for="Name">Name:</label>
+        <br><input type="text" id="Name" name="Name" placeholder="Enter Name" required >
+        <br><label for="Email">Email:</label>
+        <br><input type="email" id="Email" name="Email" placeholder="Enter Email" required title="Format:user@gmail.com">
+        <br><label date-time for="dob"> Date Of Birth:</label>
+        <br><input type="date" name="dob" id="dob" placeholder="Date Of Birth" required>
+        <br><label for="Cnic">Cnic:</label>
+        <br><input type="text" name="Cnic" id="Cnic" pattern="^\d{5}-\d{7}-\d{1}" required title="Format: xxxxx-xxxxxxx-x">
+        <br><label for="Password">Password</label>
+        <br><input type="password" id="password" name="password" required minlength="8" placeholder="At least 8 characters" pattern="(?=.*[A-Z])(?=.*[!@#$%^&*])(?=.*[0-9]).{8,}"        title="Atleast 1 Capital Alphabate,Number and Speacil Key">
+        <br>
+
+    <button>submit</button>
+    <h5> <a href="/assiment.html/login.html">Already have an Account>></a> </h5>
+
+
+
+
+    </form>
+    
+</body>
+</html>

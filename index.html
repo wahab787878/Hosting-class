@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="sliderengine/jquery.js"></script>
+    <script src="sliderengine/amazingslider.js"></script>
+    <link rel="stylesheet" type="text/css" href="sliderengine/amazingslider-1.css">
+    <script src="sliderengine/initslider-1.js"></script>
+</head>
+<body> 
+         <!-- Insert to your webpage where you want to display the slider -->
+    <div class="amazingslider-wrapper" id="amazingslider-wrapper-1" style="display:block;position:relative;max-width:900px;margin:0px auto 56px;">
+        <div class="amazingslider" id="amazingslider-1" style="display:block;position:relative;margin:0 auto;">
+            <ul class="amazingslider-slides" style="display:none;">
+                <li><img src="images/mahmoud-sulaiman-aO9nGw9Cbk0-unsplash.jpg" alt="mahmoud-sulaiman-aO9nGw9Cbk0-unsplash"  title="mahmoud-sulaiman-aO9nGw9Cbk0-unsplash" />
+                </li>
+                <li><img src="images/hasan-almasi-OwqLxCvoVxI-unsplash.jpg" alt="hasan-almasi-OwqLxCvoVxI-unsplash"  title="hasan-almasi-OwqLxCvoVxI-unsplash" />
+                </li>
+                <li><img src="images/duncan-kidd-Cju-BkSkM1k-unsplash.jpg" alt="duncan-kidd-Cju-BkSkM1k-unsplash"  title="duncan-kidd-Cju-BkSkM1k-unsplash" />
+                </li>
+                <li><img src="images/ux-gun-5Mj4PO7KIFc-unsplash.jpg" alt="ux-gun-5Mj4PO7KIFc-unsplash"  title="ux-gun-5Mj4PO7KIFc-unsplash" />
+                </li>
+                <li><img src="images/levi-meir-clancy-LheHIV3XpGM-unsplash.jpg" alt="levi-meir-clancy-LheHIV3XpGM-unsplash"  title="levi-meir-clancy-LheHIV3XpGM-unsplash" />
+                </li>
+            </ul>
+            <ul class="amazingslider-thumbnails" style="display:none;">
+                <li><img src="images/mahmoud-sulaiman-aO9nGw9Cbk0-unsplash-tn.jpg" alt="mahmoud-sulaiman-aO9nGw9Cbk0-unsplash" title="mahmoud-sulaiman-aO9nGw9Cbk0-unsplash" /></li>
+                <li><img src="images/hasan-almasi-OwqLxCvoVxI-unsplash-tn.jpg" alt="hasan-almasi-OwqLxCvoVxI-unsplash" title="hasan-almasi-OwqLxCvoVxI-unsplash" /></li>
+                <li><img src="images/duncan-kidd-Cju-BkSkM1k-unsplash-tn.jpg" alt="duncan-kidd-Cju-BkSkM1k-unsplash" title="duncan-kidd-Cju-BkSkM1k-unsplash" /></li>
+                <li><img src="images/ux-gun-5Mj4PO7KIFc-unsplash-tn.jpg" alt="ux-gun-5Mj4PO7KIFc-unsplash" title="ux-gun-5Mj4PO7KIFc-unsplash" /></li>
+                <li><img src="images/levi-meir-clancy-LheHIV3XpGM-unsplash-tn.jpg" alt="levi-meir-clancy-LheHIV3XpGM-unsplash" title="levi-meir-clancy-LheHIV3XpGM-unsplash" /></li>
+            </ul>
+        <div class="amazingslider-engine"><a href="http://amazingslider.com" title="Responsive Image Slider jQuery">Responsive Image Slider jQuery</a></div>
+        </div>
+    </div>
+    <!-- End of body section HTML codes -->
+    
+    <marquee behavior="alternate" scrollamount="5" direction="left"><h1>Register here!!! </h1></marquee>
+    <form  align=""  action="/submit.html" method="get">
+        <label for="name">Name:</label>
+        <br>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <label for="Email" >Email:</label> <br>
+        <input type="Email" id="Email" name="Email" required>
+        <br>
+        <label for="password">Password:</label> <br>
+        <input type="password" id="password" name="password" required minlength="8" placeholder="At least 8 characters" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d](?=.[!@#$%&*^ ]).{8}$" title="Atleast 1 Capital Alphabate,Number and Speacil Key">
+        <br>
+        <label date-time for="dob"  placeholder="YYYY-MM-DD">Date of Birth:</label> <br>
+        <input type="date" id="dob" name="dob" required>
+        <br>
+        <label  for="CNIC" >CNIC:</label><br>
+        <input type="text" id="CNIC" name="CNIC" required pattern="\d{5}-\d{7}-\d{1}" title="Format: xxxxx-xxxxxxx-x">
+        <label for="gender">Gender:</label><br>
+        <select id="gender" name="gender" required>
+            <option value="">Select</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select> 
+        <br>
+        <label for="number">Number:</label>
+        <br><input type="number" id="number" name="number" required>
+        <br>
+
+        <button type="submit">Submit</button>
+    </form> 
+    
+
+
+</body>
+
+
+</html>
